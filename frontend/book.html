@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c0d0f">
+    <meta name="description" content="Reserve your RentACar in three steps: trip details, car and confirmation.">
+    <title>Reserve a car | RentACar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2026-11-26c">
+    <script src="js/api.js?v=2026-11-26c" defer></script>
+    <script src="js/layout.js?v=2026-11-26c" defer></script>
+    <script src="js/book.js?v=2026-11-26c" defer></script>
+</head>
+<body data-page="book">
+    <main>
+        <section class="page-hero compact">
+            <div class="page-width">
+                <p class="eyebrow">Reservation</p>
+                <h1>Reserve your <em>car.</em></h1>
+                <p>Three short steps. You see the full price and deposit before you confirm – no payment is taken online.</p>
+            </div>
+        </section>
+
+        <section class="page-body section-ivory">
+            <div class="page-width booking-layout">
+                <div class="booking-steps">
+                    <!-- Hapi 1: udhëtimi -->
+                    <section class="booking-step" id="step-trip" aria-labelledby="trip-title">
+                        <header class="step-head">
+                            <span class="step-index">1</span>
+                            <div><h2 id="trip-title">Your trip</h2><p>Where and when do you want the car?</p></div>
+                        </header>
+                        <form class="trip-grid" id="trip-form">
+                            <label class="form-field">Pick-up location
+                                <select name="location" id="trip-location"></select>
+                            </label>
+                            <label class="form-field">Pick-up date
+                                <input type="date" name="start" id="trip-start" required>
+                            </label>
+                            <label class="form-field">Return date
+                                <input type="date" name="end" id="trip-end" required>
+                            </label>
+                        </form>
+                        <p class="form-error" id="trip-error" hidden></p>
+                    </section>
+
+                    <!-- Hapi 2: vetura -->
+                    <section class="booking-step" id="step-car" aria-labelledby="car-title">
+                        <header class="step-head">
+                            <span class="step-index">2</span>
+                            <div><h2 id="car-title">Choose your car</h2><p id="car-step-text">Only cars free for your dates are shown.</p></div>
+                        </header>
+                        <div class="fleet-toolbar" style="margin-bottom:0;padding-bottom:0;border:0">
+                            <div class="category-pills" id="book-categories" role="group" aria-label="Category">
+                                <button class="pill" type="button" data-category="" aria-pressed="true">All</button>
+                            </div>
+                            <div class="filter-bar">
+                                <select id="book-sort" aria-label="Sort">
+                                    <option value="price">Price: low to high</option>
+                                    <option value="price-desc">Price: high to low</option>
+                                    <option value="rating">Best rated</option>
+                                </select>
+                            </div>
+                        </div>
+                        <p class="notice" id="car-notice" hidden></p>
+                        <div class="pick-list" id="pick-list" aria-live="polite"></div>
+                    </section>
+
+                    <!-- Hapi 3: konfirmimi -->
+                    <section class="booking-step is-locked" id="step-confirm" aria-labelledby="confirm-title">
+                        <header class="step-head">
+                            <span class="step-index">3</span>
+                            <div><h2 id="confirm-title">Confirm</h2><p>Check the details and send the reservation.</p></div>
+                        </header>
+                        <div id="account-box"></div>
+                        <ul class="assurances">
+                            <li>Free cancellation while the booking is pending or confirmed</li>
+                            <li>The deposit is returned after the return inspection</li>
+                            <li>Photo inspection at pick-up and return – you see the same report</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <!-- Përmbledhja -->
+                <aside class="summary-card" aria-label="Booking summary">
+                    <div id="summary-empty" class="summary-empty">
+                        <p class="eyebrow light" style="justify-content:center">Summary</p>
+                        <p>Choose a car to see the full price.</p>
+                    </div>
+                    <div id="summary" hidden>
+                        <img id="summary-image" alt="">
+                        <div class="summary-body">
+                            <p class="car-type" id="summary-category"></p>
+                            <h3 id="summary-title"></h3>
+                            <dl class="summary-list">
+                                <div><dt>Pick-up</dt><dd id="summary-pickup"></dd></div>
+                                <div><dt>Return</dt><dd id="summary-return"></dd></div>
+                                <div><dt>Location</dt><dd id="summary-location"></dd></div>
+                                <div><dt>Price per day</dt><dd id="summary-day"></dd></div>
+                                <div><dt>Days</dt><dd id="summary-days"></dd></div>
+                                <div><dt>Refundable deposit</dt><dd id="summary-deposit"></dd></div>
+                            </dl>
+                            <div class="summary-total"><span>Total</span><strong id="summary-total"></strong></div>
+                            <button class="button button-gold" type="button" id="confirm-button">Confirm reservation</button>
+                            <p class="form-error" id="confirm-error" hidden></p>
+                            <p class="summary-note">The deposit is held at pick-up and returned after the return inspection, minus any confirmed new damage.</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

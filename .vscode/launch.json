@@ -1,0 +1,16 @@
+{
+    // F5 nis serverin (backend + faqja) në http://localhost:8000
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "RentACar: nis serverin",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "uvicorn",
+            "args": ["app.main:app", "--port", "8000", "--reload"],
+            "cwd": "${workspaceFolder}/backend",
+            "python": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+            "justMyCode": true
+        }
+    ]
+}

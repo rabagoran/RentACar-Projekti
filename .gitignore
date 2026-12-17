@@ -1,0 +1,16 @@
+# Sekretet – kurrë në GitHub (çelësi JWT, fjalëkalimi i bazës, API key)
+backend/.env
+
+# Mjedisi i Python-it dhe skedarët e përkohshëm
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Fotot e ngarkuara nga inspektimet reale (të dhëna personale të klientëve)
+backend/uploads/
+
+# Modeli i trajnuar dhe të dhënat e trajnimit (shumë të mëdha për git)
+backend/models/*.pt
+backend/training/datasets/
+backend/training/runs/

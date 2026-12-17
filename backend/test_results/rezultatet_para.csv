@@ -1,0 +1,253 @@
+vetura,skenari,lloji,u_gjet_demi,alarme_te_rreme,drejtimi
+audi-a3,N1 kend i ndryshem,pa dem,,0,0.969
+audi-a3,N2 drite + hije,pa dem,,1,0.991
+audi-a3,N3 zhurme + JPEG,pa dem,,0,0.991
+audi-a3,N4 te gjitha bashke,pa dem,,1,0.963
+audi-a3,N5 kend i madh (6%),pa dem,,1,0.956
+audi-a3,D1 gervishtje,me dem,JO,1,0.965
+audi-a3,D2 grope,me dem,JO,1,0.964
+audi-a3,D3 boje e hequr,me dem,JO,1,0.965
+audi-a3,D4 ngjitese,me dem,JO,1,0.968
+audi-q5,N1 kend i ndryshem,pa dem,,0,0.983
+audi-q5,N2 drite + hije,pa dem,,1,0.996
+audi-q5,N3 zhurme + JPEG,pa dem,,3,0.988
+audi-q5,N4 te gjitha bashke,pa dem,,1,0.98
+audi-q5,N5 kend i madh (6%),pa dem,,5,0.966
+audi-q5,D1 gervishtje,me dem,JO,1,0.979
+audi-q5,D2 grope,me dem,JO,1,0.978
+audi-q5,D3 boje e hequr,me dem,JO,1,0.977
+audi-q5,D4 ngjitese,me dem,JO,1,0.973
+bmw-3-series,N1 kend i ndryshem,pa dem,,0,0.964
+bmw-3-series,N2 drite + hije,pa dem,,1,0.992
+bmw-3-series,N3 zhurme + JPEG,pa dem,,0,0.993
+bmw-3-series,N4 te gjitha bashke,pa dem,,1,0.953
+bmw-3-series,N5 kend i madh (6%),pa dem,,2,0.959
+bmw-3-series,D1 gervishtje,me dem,JO,1,0.952
+bmw-3-series,D2 grope,me dem,JO,1,0.973
+bmw-3-series,D3 boje e hequr,me dem,JO,1,0.968
+bmw-3-series,D4 ngjitese,me dem,JO,1,0.965
+bmw-5-series,N1 kend i ndryshem,pa dem,,0,0.969
+bmw-5-series,N2 drite + hije,pa dem,,1,0.989
+bmw-5-series,N3 zhurme + JPEG,pa dem,,0,0.995
+bmw-5-series,N4 te gjitha bashke,pa dem,,3,0.961
+bmw-5-series,N5 kend i madh (6%),pa dem,,4,0.944
+bmw-5-series,D1 gervishtje,me dem,JO,1,0.963
+bmw-5-series,D2 grope,me dem,PO,2,0.962
+bmw-5-series,D3 boje e hequr,me dem,JO,1,0.977
+bmw-5-series,D4 ngjitese,me dem,JO,1,0.963
+citroen-c3,N1 kend i ndryshem,pa dem,,0,0.969
+citroen-c3,N2 drite + hije,pa dem,,2,0.984
+citroen-c3,N3 zhurme + JPEG,pa dem,,1,0.983
+citroen-c3,N4 te gjitha bashke,pa dem,,1,0.96
+citroen-c3,N5 kend i madh (6%),pa dem,,2,0.966
+citroen-c3,D1 gervishtje,me dem,JO,1,0.967
+citroen-c3,D2 grope,me dem,PO,2,0.956
+citroen-c3,D3 boje e hequr,me dem,JO,3,0.96
+citroen-c3,D4 ngjitese,me dem,JO,2,0.964
+dacia-duster,N1 kend i ndryshem,pa dem,,0,0.98
+dacia-duster,N2 drite + hije,pa dem,,1,0.994
+dacia-duster,N3 zhurme + JPEG,pa dem,,0,0.994
+dacia-duster,N4 te gjitha bashke,pa dem,,1,0.977
+dacia-duster,N5 kend i madh (6%),pa dem,,2,0.971
+dacia-duster,D1 gervishtje,me dem,JO,1,0.97
+dacia-duster,D2 grope,me dem,JO,1,0.979
+dacia-duster,D3 boje e hequr,me dem,JO,1,0.979
+dacia-duster,D4 ngjitese,me dem,PO,1,0.975
+fiat-500,N1 kend i ndryshem,pa dem,,0,0.966
+fiat-500,N2 drite + hije,pa dem,,1,0.987
+fiat-500,N3 zhurme + JPEG,pa dem,,0,0.978
+fiat-500,N4 te gjitha bashke,pa dem,,1,0.954
+fiat-500,N5 kend i madh (6%),pa dem,,2,0.951
+fiat-500,D1 gervishtje,me dem,JO,1,0.957
+fiat-500,D2 grope,me dem,JO,1,0.948
+fiat-500,D3 boje e hequr,me dem,JO,1,0.968
+fiat-500,D4 ngjitese,me dem,JO,1,0.966
+fiat-panda,N1 kend i ndryshem,pa dem,,0,0.973
+fiat-panda,N2 drite + hije,pa dem,,1,0.99
+fiat-panda,N3 zhurme + JPEG,pa dem,,0,0.983
+fiat-panda,N4 te gjitha bashke,pa dem,,1,0.972
+fiat-panda,N5 kend i madh (6%),pa dem,,5,0.964
+fiat-panda,D1 gervishtje,me dem,JO,1,0.962
+fiat-panda,D2 grope,me dem,JO,1,0.965
+fiat-panda,D3 boje e hequr,me dem,JO,1,0.976
+fiat-panda,D4 ngjitese,me dem,JO,1,0.981
+ford-mustang,N1 kend i ndryshem,pa dem,,0,0.982
+ford-mustang,N2 drite + hije,pa dem,,2,0.993
+ford-mustang,N3 zhurme + JPEG,pa dem,,0,0.996
+ford-mustang,N4 te gjitha bashke,pa dem,,1,0.974
+ford-mustang,N5 kend i madh (6%),pa dem,,2,0.97
+ford-mustang,D1 gervishtje,me dem,JO,1,0.975
+ford-mustang,D2 grope,me dem,JO,1,0.969
+ford-mustang,D3 boje e hequr,me dem,JO,1,0.973
+ford-mustang,D4 ngjitese,me dem,JO,1,0.976
+hyundai-tucson,N1 kend i ndryshem,pa dem,,0,0.967
+hyundai-tucson,N2 drite + hije,pa dem,,3,0.989
+hyundai-tucson,N3 zhurme + JPEG,pa dem,,0,0.988
+hyundai-tucson,N4 te gjitha bashke,pa dem,,1,0.96
+hyundai-tucson,N5 kend i madh (6%),pa dem,,1,0.961
+hyundai-tucson,D1 gervishtje,me dem,JO,1,0.962
+hyundai-tucson,D2 grope,me dem,JO,3,0.964
+hyundai-tucson,D3 boje e hequr,me dem,JO,1,0.967
+hyundai-tucson,D4 ngjitese,me dem,JO,1,0.964
+jeep-compass,N1 kend i ndryshem,pa dem,,0,0.961
+jeep-compass,N2 drite + hije,pa dem,,1,0.988
+jeep-compass,N3 zhurme + JPEG,pa dem,,0,0.979
+jeep-compass,N4 te gjitha bashke,pa dem,,1,0.953
+jeep-compass,N5 kend i madh (6%),pa dem,,0,0.939
+jeep-compass,D1 gervishtje,me dem,JO,1,0.951
+jeep-compass,D2 grope,me dem,JO,1,0.962
+jeep-compass,D3 boje e hequr,me dem,JO,1,0.949
+jeep-compass,D4 ngjitese,me dem,JO,1,0.958
+kia-sportage,N1 kend i ndryshem,pa dem,,0,0.977
+kia-sportage,N2 drite + hije,pa dem,,3,0.993
+kia-sportage,N3 zhurme + JPEG,pa dem,,0,0.985
+kia-sportage,N4 te gjitha bashke,pa dem,,1,0.975
+kia-sportage,N5 kend i madh (6%),pa dem,,0,0.967
+kia-sportage,D1 gervishtje,me dem,JO,1,0.972
+kia-sportage,D2 grope,me dem,JO,1,0.981
+kia-sportage,D3 boje e hequr,me dem,JO,1,0.98
+kia-sportage,D4 ngjitese,me dem,JO,1,0.977
+mazda-cx-5,N1 kend i ndryshem,pa dem,,0,0.966
+mazda-cx-5,N2 drite + hije,pa dem,,0,0.984
+mazda-cx-5,N3 zhurme + JPEG,pa dem,,0,0.982
+mazda-cx-5,N4 te gjitha bashke,pa dem,,1,0.963
+mazda-cx-5,N5 kend i madh (6%),pa dem,,0,0.961
+mazda-cx-5,D1 gervishtje,me dem,JO,1,0.963
+mazda-cx-5,D2 grope,me dem,JO,1,0.978
+mazda-cx-5,D3 boje e hequr,me dem,JO,1,0.97
+mazda-cx-5,D4 ngjitese,me dem,JO,1,0.956
+mercedes-benz-a-class,N1 kend i ndryshem,pa dem,,0,0.958
+mercedes-benz-a-class,N2 drite + hije,pa dem,,1,0.991
+mercedes-benz-a-class,N3 zhurme + JPEG,pa dem,,0,0.991
+mercedes-benz-a-class,N4 te gjitha bashke,pa dem,,2,0.975
+mercedes-benz-a-class,N5 kend i madh (6%),pa dem,,0,0.96
+mercedes-benz-a-class,D1 gervishtje,me dem,JO,1,0.962
+mercedes-benz-a-class,D2 grope,me dem,JO,1,0.962
+mercedes-benz-a-class,D3 boje e hequr,me dem,JO,1,0.976
+mercedes-benz-a-class,D4 ngjitese,me dem,JO,1,0.954
+mini-cooper,N1 kend i ndryshem,pa dem,,0,0.971
+mini-cooper,N2 drite + hije,pa dem,,1,0.986
+mini-cooper,N3 zhurme + JPEG,pa dem,,0,0.993
+mini-cooper,N4 te gjitha bashke,pa dem,,3,0.964
+mini-cooper,N5 kend i madh (6%),pa dem,,5,0.953
+mini-cooper,D1 gervishtje,me dem,JO,1,0.971
+mini-cooper,D2 grope,me dem,JO,3,0.953
+mini-cooper,D3 boje e hequr,me dem,JO,1,0.963
+mini-cooper,D4 ngjitese,me dem,JO,1,0.964
+nissan-qashqai,N1 kend i ndryshem,pa dem,,0,0.927
+nissan-qashqai,N2 drite + hije,pa dem,,2,0.968
+nissan-qashqai,N3 zhurme + JPEG,pa dem,,0,0.979
+nissan-qashqai,N4 te gjitha bashke,pa dem,,1,0.914
+nissan-qashqai,N5 kend i madh (6%),pa dem,,6,0.915
+nissan-qashqai,D1 gervishtje,me dem,JO,1,0.906
+nissan-qashqai,D2 grope,me dem,JO,1,0.885
+nissan-qashqai,D3 boje e hequr,me dem,JO,1,0.911
+nissan-qashqai,D4 ngjitese,me dem,JO,1,0.893
+opel-corsa,N1 kend i ndryshem,pa dem,,0,0.958
+opel-corsa,N2 drite + hije,pa dem,,3,0.988
+opel-corsa,N3 zhurme + JPEG,pa dem,,0,0.993
+opel-corsa,N4 te gjitha bashke,pa dem,,0,0.955
+opel-corsa,N5 kend i madh (6%),pa dem,,0,0.961
+opel-corsa,D1 gervishtje,me dem,JO,1,0.954
+opel-corsa,D2 grope,me dem,JO,1,0.954
+opel-corsa,D3 boje e hequr,me dem,JO,1,0.964
+opel-corsa,D4 ngjitese,me dem,JO,2,0.961
+peugeot-208,N1 kend i ndryshem,pa dem,,0,0.971
+peugeot-208,N2 drite + hije,pa dem,,1,0.993
+peugeot-208,N3 zhurme + JPEG,pa dem,,0,0.996
+peugeot-208,N4 te gjitha bashke,pa dem,,1,0.978
+peugeot-208,N5 kend i madh (6%),pa dem,,0,0.971
+peugeot-208,D1 gervishtje,me dem,JO,1,0.969
+peugeot-208,D2 grope,me dem,JO,1,0.981
+peugeot-208,D3 boje e hequr,me dem,JO,1,0.976
+peugeot-208,D4 ngjitese,me dem,JO,1,0.97
+peugeot-3008,N1 kend i ndryshem,pa dem,,0,0.897
+peugeot-3008,N2 drite + hije,pa dem,,1,0.948
+peugeot-3008,N3 zhurme + JPEG,pa dem,,2,0.939
+peugeot-3008,N4 te gjitha bashke,pa dem,,1,0.85
+peugeot-3008,N5 kend i madh (6%),pa dem,,4,0.864
+peugeot-3008,D1 gervishtje,me dem,JO,1,0.892
+peugeot-3008,D2 grope,me dem,JO,0,0.867
+peugeot-3008,D3 boje e hequr,me dem,JO,1,0.898
+peugeot-3008,D4 ngjitese,me dem,JO,1,0.856
+range-rover-evoque,N1 kend i ndryshem,pa dem,,3,0.913
+range-rover-evoque,N2 drite + hije,pa dem,,2,0.976
+range-rover-evoque,N3 zhurme + JPEG,pa dem,,0,0.986
+range-rover-evoque,N4 te gjitha bashke,pa dem,,1,0.922
+range-rover-evoque,N5 kend i madh (6%),pa dem,,3,0.901
+range-rover-evoque,D1 gervishtje,me dem,JO,1,0.951
+range-rover-evoque,D2 grope,me dem,JO,1,0.941
+range-rover-evoque,D3 boje e hequr,me dem,JO,1,0.931
+range-rover-evoque,D4 ngjitese,me dem,JO,1,0.924
+renault-clio,N1 kend i ndryshem,pa dem,,0,0.972
+renault-clio,N2 drite + hije,pa dem,,1,0.979
+renault-clio,N3 zhurme + JPEG,pa dem,,0,0.995
+renault-clio,N4 te gjitha bashke,pa dem,,1,0.964
+renault-clio,N5 kend i madh (6%),pa dem,,0,0.964
+renault-clio,D1 gervishtje,me dem,JO,1,0.954
+renault-clio,D2 grope,me dem,JO,1,0.953
+renault-clio,D3 boje e hequr,me dem,JO,1,0.973
+renault-clio,D4 ngjitese,me dem,JO,1,0.956
+skoda-octavia,N1 kend i ndryshem,pa dem,,0,0.956
+skoda-octavia,N2 drite + hije,pa dem,,1,0.988
+skoda-octavia,N3 zhurme + JPEG,pa dem,,0,0.972
+skoda-octavia,N4 te gjitha bashke,pa dem,,2,0.947
+skoda-octavia,N5 kend i madh (6%),pa dem,,0,0.919
+skoda-octavia,D1 gervishtje,me dem,JO,1,0.943
+skoda-octavia,D2 grope,me dem,JO,1,0.946
+skoda-octavia,D3 boje e hequr,me dem,JO,1,0.938
+skoda-octavia,D4 ngjitese,me dem,JO,1,0.946
+tesla-model-3,N1 kend i ndryshem,pa dem,,0,0.984
+tesla-model-3,N2 drite + hije,pa dem,,1,0.997
+tesla-model-3,N3 zhurme + JPEG,pa dem,,0,0.997
+tesla-model-3,N4 te gjitha bashke,pa dem,,1,0.975
+tesla-model-3,N5 kend i madh (6%),pa dem,,3,0.972
+tesla-model-3,D1 gervishtje,me dem,JO,3,0.977
+tesla-model-3,D2 grope,me dem,JO,1,0.969
+tesla-model-3,D3 boje e hequr,me dem,PO,1,0.981
+tesla-model-3,D4 ngjitese,me dem,JO,1,0.982
+toyota-corolla,N1 kend i ndryshem,pa dem,,0,0.97
+toyota-corolla,N2 drite + hije,pa dem,,1,0.991
+toyota-corolla,N3 zhurme + JPEG,pa dem,,0,0.981
+toyota-corolla,N4 te gjitha bashke,pa dem,,1,0.951
+toyota-corolla,N5 kend i madh (6%),pa dem,,3,0.961
+toyota-corolla,D1 gervishtje,me dem,JO,1,0.967
+toyota-corolla,D2 grope,me dem,JO,1,0.955
+toyota-corolla,D3 boje e hequr,me dem,JO,2,0.962
+toyota-corolla,D4 ngjitese,me dem,JO,1,0.967
+toyota-yaris,N1 kend i ndryshem,pa dem,,0,0.973
+toyota-yaris,N2 drite + hije,pa dem,,1,0.99
+toyota-yaris,N3 zhurme + JPEG,pa dem,,0,0.988
+toyota-yaris,N4 te gjitha bashke,pa dem,,3,0.967
+toyota-yaris,N5 kend i madh (6%),pa dem,,0,0.973
+toyota-yaris,D1 gervishtje,me dem,JO,1,0.975
+toyota-yaris,D2 grope,me dem,JO,1,0.98
+toyota-yaris,D3 boje e hequr,me dem,JO,1,0.972
+toyota-yaris,D4 ngjitese,me dem,JO,1,0.974
+volkswagen-golf,N1 kend i ndryshem,pa dem,,0,0.969
+volkswagen-golf,N2 drite + hije,pa dem,,1,0.987
+volkswagen-golf,N3 zhurme + JPEG,pa dem,,0,0.988
+volkswagen-golf,N4 te gjitha bashke,pa dem,,1,0.966
+volkswagen-golf,N5 kend i madh (6%),pa dem,,2,0.965
+volkswagen-golf,D1 gervishtje,me dem,JO,1,0.97
+volkswagen-golf,D2 grope,me dem,JO,1,0.966
+volkswagen-golf,D3 boje e hequr,me dem,JO,1,0.968
+volkswagen-golf,D4 ngjitese,me dem,JO,1,0.971
+volkswagen-tiguan,N1 kend i ndryshem,pa dem,,0,0.979
+volkswagen-tiguan,N2 drite + hije,pa dem,,1,0.992
+volkswagen-tiguan,N3 zhurme + JPEG,pa dem,,0,0.986
+volkswagen-tiguan,N4 te gjitha bashke,pa dem,,1,0.971
+volkswagen-tiguan,N5 kend i madh (6%),pa dem,,2,0.969
+volkswagen-tiguan,D1 gervishtje,me dem,JO,1,0.975
+volkswagen-tiguan,D2 grope,me dem,JO,1,0.976
+volkswagen-tiguan,D3 boje e hequr,me dem,JO,1,0.969
+volkswagen-tiguan,D4 ngjitese,me dem,JO,1,0.971
+volvo-xc40,N1 kend i ndryshem,pa dem,,0,0.969
+volvo-xc40,N2 drite + hije,pa dem,,1,0.992
+volvo-xc40,N3 zhurme + JPEG,pa dem,,0,0.993
+volvo-xc40,N4 te gjitha bashke,pa dem,,1,0.969
+volvo-xc40,N5 kend i madh (6%),pa dem,,0,0.955
+volvo-xc40,D1 gervishtje,me dem,JO,1,0.964
+volvo-xc40,D2 grope,me dem,JO,1,0.973
+volvo-xc40,D3 boje e hequr,me dem,JO,1,0.96
+volvo-xc40,D4 ngjitese,me dem,JO,1,0.975

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#0c0d0f">
+        <meta name="description" content="RentACar administration dashboard.">
+        <title>Dashboard | RentACar</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css?v=2026-11-26c">
+        <link rel="stylesheet" href="dashboard.css?v=2026-11-26c">
+        <script src="js/api.js?v=2026-11-26c" defer></script>
+        <script src="js/layout.js?v=2026-11-26c" defer></script>
+        <script src="js/tabs.js?v=2026-11-26c" defer></script>
+        <script src="js/admin.js?v=2026-11-26c" defer></script>
+    </head>
+    <body data-page="admin">
+        <main class="dash-main">
+            <div class="page-width">
+                <div class="dash-head">
+                    <div>
+                        <p class="eyebrow"><span></span> ADMINISTRATION</p>
+                        <h1>Dashboard</h1>
+                    </div>
+                    <div class="tabs" role="tablist">
+                        <button type="button" role="tab" aria-selected="true" data-tab="overview">Overview</button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="reservations">Reservations</button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="damages">Damages</button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="fleet">Fleet</button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="maintenance">Maintenance <span class="tab-count" id="reminder-count" hidden></span></button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="users">Users</button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="messages">Messages <span class="tab-count" id="message-count" hidden></span></button>
+                        <button type="button" role="tab" aria-selected="false" data-tab="reviews">Reviews</button>
+                    </div>
+                </div>
+
+                <section data-panel="overview">
+                    <div class="stat-grid" id="stats"></div>
+                    <div class="two-col">
+                        <div class="panel">
+                            <h2>Revenue – last 6 months</h2>
+                            <div class="bar-chart" id="revenue-chart"></div>
+                        </div>
+                        <div class="panel">
+                            <h2>Most booked cars</h2>
+                            <ol class="rank-list" id="top-cars"></ol>
+                        </div>
+                    </div>
+                    <div class="panel" style="margin-top:22px">
+                        <h2>Fleet reminders</h2>
+                        <p class="muted">Service, registration and insurance deadlines in the next 30 days (or already passed).</p>
+                        <ul class="reminder-list" id="reminders"></ul>
+                    </div>
+                </section>
+
+                <section class="panel" data-panel="reservations" hidden>
+                    <h2>Reservations</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>#</th><th>Car</th><th>Client</th><th>Dates</th><th>Total</th><th>Status</th><th></th></tr></thead>
+                            <tbody id="reservations"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" data-panel="damages" hidden>
+                    <h2>Detected damages</h2>
+                    <p class="muted">Found automatically by comparing pick-up and return photos. Open the report to confirm or reject each one.</p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Reservation</th><th>Car</th><th>Client</th><th>Side</th><th>Severity</th><th>Confidence</th><th>Cost</th><th>Status</th><th></th></tr></thead>
+                            <tbody id="damages"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section data-panel="fleet" hidden>
+                    <div class="panel">
+                        <h2>Add a car</h2>
+                        <form class="recommend-form" id="car-form" style="grid-template-columns: repeat(4, 1fr)">
+                            <label class="form-field">Brand<input name="brand" required></label>
+                            <label class="form-field">Model<input name="model" required></label>
+                            <label class="form-field">Year<input name="year" type="number" min="1990" max="2100" value="2024" required></label>
+                            <label class="form-field">Price / day (€)<input name="price_per_day" type="number" min="1" step="0.5" required></label>
+                            <label class="form-field">Category<select name="category_id" required></select></label>
+                            <label class="form-field">Location<select name="location_id" required></select></label>
+                            <label class="form-field">Transmission
+                                <select name="transmission"><option value="MANUAL">Manual</option><option value="AUTOMATIC">Automatic</option></select>
+                            </label>
+                            <label class="form-field">Fuel
+                                <select name="fuel_type"><option value="PETROL">Petrol</option><option value="DIESEL">Diesel</option><option value="HYBRID">Hybrid</option><option value="ELECTRIC">Electric</option></select>
+                            </label>
+                            <label class="form-field">Seats<input name="seats" type="number" min="2" max="9" value="5" required></label>
+                            <label class="form-field">Deposit (€)<input name="deposit" type="number" min="0" value="300" required></label>
+                            <label class="form-field">Plate number<input name="plate_number"></label>
+                            <label class="form-field">Photo<input name="photo" type="file" accept="image/*"></label>
+                            <label class="form-field" style="grid-column: 1 / -1">Description<input name="description" maxlength="400"></label>
+                            <button class="button button-primary" type="submit">Add car</button>
+                        </form>
+                    </div>
+                    <div class="panel">
+                        <h2>Fleet</h2>
+                        <div class="table-wrap">
+                            <table>
+                                <thead><tr><th></th><th>Car</th><th>Category</th><th>Price / day</th><th>Bookings</th><th>Rating</th><th>Status</th><th></th></tr></thead>
+                                <tbody id="fleet"></tbody>
+                            </table>
+                        </div>
+                        <p class="muted">Cars with booking history cannot be deleted (the bookings, invoices and damage reports must stay correct) – deactivate them instead. A deactivated car is hidden from clients.</p>
+                    </div>
+                </section>
+
+                <section class="panel" data-panel="maintenance" hidden>
+                    <h2>Fleet maintenance</h2>
+                    <p class="muted">Mileage is updated automatically from pick-up and return inspections. Click <b>Manage</b> to record a service, repair, tyres, registration or insurance.</p>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Car</th><th>Mileage</th><th>Next service</th><th>Registration</th><th>Insurance</th><th>Reminders</th><th>Costs</th><th></th></tr></thead>
+                            <tbody id="maintenance"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" data-panel="users" hidden>
+                    <h2>Users</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Name</th><th>Contact</th><th>Role</th><th>Bookings</th><th>Total spent</th><th>Last booking</th><th>Member since</th><th>Status</th><th></th></tr></thead>
+                            <tbody id="users"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" data-panel="messages" hidden>
+                    <h2>Messages from the contact form</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Received</th><th>From</th><th>Message</th><th></th></tr></thead>
+                            <tbody id="messages"></tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section class="panel" data-panel="reviews" hidden>
+                    <h2>Client reviews</h2>
+                    <div class="table-wrap">
+                        <table>
+                            <thead><tr><th>Date</th><th>Car</th><th>Client</th><th>Rating</th><th>Comment</th><th></th></tr></thead>
+                            <tbody id="reviews"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </div>
+
+            <dialog class="modal wide" id="inspection-modal" aria-labelledby="inspection-title">
+                <form class="modal-card" id="inspection-form">
+                    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+                    <div class="modal-body">
+                        <p class="car-type" id="inspection-type"></p>
+                        <h2 id="inspection-title"></h2>
+                        <p class="modal-text" id="inspection-help"></p>
+                        <div class="angle-grid">
+                            <label class="angle-input">Front<input type="file" name="front" accept="image/*" capture="environment"></label>
+                            <label class="angle-input">Rear<input type="file" name="rear" accept="image/*" capture="environment"></label>
+                            <label class="angle-input">Left side<input type="file" name="left" accept="image/*" capture="environment"></label>
+                            <label class="angle-input">Right side<input type="file" name="right" accept="image/*" capture="environment"></label>
+                        </div>
+                        <div class="form-grid">
+                            <label class="form-field">Mileage (km)<input type="number" name="mileage_km" min="0"></label>
+                            <label class="form-field">Fuel level (%)<input type="number" name="fuel_level" min="0" max="100"></label>
+                            <label class="form-field full">Notes<input name="notes" maxlength="500"></label>
+                        </div>
+                        <p class="form-error" id="inspection-error" hidden></p>
+                        <button class="button button-primary" type="submit" id="inspection-submit">Save inspection</button>
+                    </div>
+                </form>
+            </dialog>
+            <dialog class="modal wide" id="maintenance-modal" aria-labelledby="maintenance-title">
+                <div class="modal-card">
+                    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+                    <div class="modal-body">
+                        <p class="car-type">FLEET MAINTENANCE</p>
+                        <h2 id="maintenance-title"></h2>
+                        <div class="alert-chips" id="maintenance-alerts"></div>
+
+                        <h3 style="margin:18px 0 10px">Car data</h3>
+                        <form class="inline-form" id="fleet-info-form">
+                            <label class="form-field">Current mileage (km)<input type="number" name="mileage_km" min="0"></label>
+                            <label class="form-field">Service every (km)<input type="number" name="service_interval_km" min="1000" step="500" required></label>
+                            <label class="form-field">Last service (km)<input type="number" name="last_service_km" min="0"></label>
+                            <label class="form-field">Last service date<input type="date" name="last_service_date"></label>
+                            <label class="form-field">Registration valid until<input type="date" name="registration_expiry"></label>
+                            <label class="form-field">Insurance valid until<input type="date" name="insurance_expiry"></label>
+                            <button class="btn-sm primary full" type="submit">Save car data</button>
+                        </form>
+
+                        <h3 style="margin:22px 0 10px">Add a record</h3>
+                        <form class="inline-form" id="maintenance-form">
+                            <label class="form-field">Type
+                                <select name="type">
+                                    <option value="SERVICE">Service</option>
+                                    <option value="REPAIR">Repair</option>
+                                    <option value="TIRES">Tyres</option>
+                                    <option value="REGISTRATION">Registration renewed</option>
+                                    <option value="INSURANCE">Insurance renewed</option>
+                                    <option value="OTHER">Other</option>
+                                </select>
+                            </label>
+                            <label class="form-field">Date<input type="date" name="service_date" required></label>
+                            <label class="form-field">Mileage (km)<input type="number" name="mileage_km" min="0"></label>
+                            <label class="form-field">Cost (€)<input type="number" name="cost" min="0" step="0.01" value="0"></label>
+                            <label class="form-field" data-valid-until hidden>Valid until<input type="date" name="valid_until"></label>
+                            <label class="form-field full">Notes<input name="notes" maxlength="500"></label>
+                            <button class="btn-sm primary full" type="submit">Add record</button>
+                        </form>
+                        <p class="form-error" id="maintenance-error" hidden></p>
+
+                        <h3 style="margin:22px 0 0">History</h3>
+                        <ul class="history-list" id="maintenance-history"></ul>
+                    </div>
+                </div>
+            </dialog>
+        </main>
+    </body>
+</html>

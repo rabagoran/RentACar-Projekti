@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0c0d0f">
+    <meta name="description" content="Contact the RentACar team.">
+    <title>Contact | RentACar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=2026-11-26c">
+    <script src="js/api.js?v=2026-11-26c" defer></script>
+    <script src="js/layout.js?v=2026-11-26c" defer></script>
+    <script src="secondary.js?v=2026-11-26c" defer></script>
+</head>
+<body data-page="contact">
+    <main>
+        <section class="page-hero">
+            <div class="page-width">
+                <p class="eyebrow">We are here to help</p>
+                <h1>Get in <em>touch.</em></h1>
+                <p>A question about a car or a booking? Send us a message – a person replies within one working day.</p>
+            </div>
+        </section>
+        <section class="page-body">
+            <div class="page-width contact-layout">
+                <div class="contact-cards">
+                    <div class="contact-card"><p class="eyebrow">Head office</p><h3>Prishtinë</h3><p>Rr. Nëna Terezë 12</p><a href="tel:+38344100200">+383 44 100 200</a><p class="muted">Mon–Sat · 08:00–20:00</p></div>
+                    <div class="contact-card"><p class="eyebrow">Airport desk</p><h3>Adem Jashari Airport</h3><p>Arrivals hall, Sllatinë e Madhe</p><a href="tel:+38344100201">+383 44 100 201</a><p class="muted">Every day · 07:00–23:00</p></div>
+                    <div class="contact-card"><p class="eyebrow">Branches</p><h3>Prizren &amp; Pejë</h3><p>Rr. Remzi Ademaj 5, Prizren</p><p>Rr. Mbretëresha Teutë 20, Pejë</p></div>
+                </div>
+                <form class="form-card" data-contact-form>
+                    <h2>Send a message</h2>
+                    <p class="muted">We will reply to the email address you give us.</p>
+                    <div class="form-grid">
+                        <label class="form-field">Your name<input type="text" name="name" autocomplete="name" required></label>
+                        <label class="form-field">Email address<input type="email" name="email" autocomplete="email" required></label>
+                        <label class="form-field full">Subject<input type="text" name="subject" required></label>
+                        <label class="form-field full">Message<textarea name="message" minlength="5" maxlength="2000" required></textarea></label>
+                    </div>
+                    <button class="button button-dark" type="submit">Send message</button>
+                    <p class="form-error" data-form-message hidden></p>
+                    <p class="notice success" data-form-success hidden style="margin-top:16px"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

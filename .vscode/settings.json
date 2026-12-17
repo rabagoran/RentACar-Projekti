@@ -1,0 +1,10 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/backend/.venv/Scripts/python.exe",
+    "python.analysis.extraPaths": ["${workspaceFolder}/backend"],
+    "files.exclude": {
+        "**/__pycache__": true,
+        "**/.venv": true,
+        "frontend/.git": true
+    },
+    "python-envs.defaultEnvManager": "ms-python.python:system"
+}

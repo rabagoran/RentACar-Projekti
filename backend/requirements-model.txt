@@ -1,0 +1,2 @@
+# Opsionale: vetëm për modelin e trajnuar të dëmtimeve (shih training/README.md). ~1 GB me torch.
+ultralytics>=8.3

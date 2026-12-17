@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#0c0d0f">
+        <meta name="description" content="Photo inspection and damage report.">
+        <title>Inspection report | RentACar</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css?v=2026-11-26c">
+        <link rel="stylesheet" href="dashboard.css?v=2026-11-26c">
+        <script src="js/api.js?v=2026-11-26c" defer></script>
+        <script src="js/layout.js?v=2026-11-26c" defer></script>
+        <script src="js/tabs.js?v=2026-11-26c" defer></script>
+        <script src="js/report.js?v=2026-11-26c" defer></script>
+    </head>
+    <body data-page="dashboard">
+        <main class="dash-main">
+            <div class="page-width">
+                <div class="dash-head">
+                    <div>
+                        <p class="eyebrow"><span></span> INSPECTION &amp; DAMAGE REPORT</p>
+                        <h1 id="report-title">Inspection report</h1>
+                        <p class="muted" id="report-subtitle"></p>
+                    </div>
+                    <a class="btn-sm" id="back-link" href="dashboard.html">← Back</a>
+                </div>
+                <ol class="steps" id="steps"></ol>
+                <div class="panel">
+                    <h2>Summary</h2>
+                    <div class="summary-grid" id="summary"></div>
+                </div>
+                <div id="angles"></div>
+            </div>
+        </main>
+    </body>
+</html>
